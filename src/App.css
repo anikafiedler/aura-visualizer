@@ -1,0 +1,225 @@
+body {
+  margin: 0;
+  background: #050505;
+  color: white;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 42px 18px 72px;
+  box-sizing: border-box;
+}
+
+.aura-panel {
+  width: min(460px, 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 22px;
+}
+
+.aura-header {
+  text-align: center;
+}
+
+h1 {
+  font-size: clamp(48px, 12vw, 76px);
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  margin: 0 0 12px;
+}
+
+.spotify-status,
+.track-line {
+  margin: 0;
+  color: rgba(255,255,255,0.62);
+  font-size: 14px;
+}
+
+.section-divider {
+  width: 100%;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,0.28),
+    transparent
+  );
+}
+
+.section-label {
+  margin: 0 0 14px;
+  color: rgba(255,255,255,0.5);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.atmosphere-section,
+.choice-section {
+  text-align: center;
+}
+
+.atmosphere-section h2 {
+  margin: 0;
+  color: white;
+  font-size: 42px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.atmosphere-tags {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin: 18px 0;
+  color: rgba(255,255,255,0.86);
+  font-size: 18px;
+}
+
+.choice-list {
+  display: grid;
+  gap: 10px;
+}
+
+button {
+  font: inherit;
+}
+
+.choice-button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 9px 4px;
+  border: 0;
+  background: transparent;
+  color: rgba(255,255,255,0.72);
+  cursor: pointer;
+  font-size: 19px;
+  text-align: left;
+}
+
+.choice-button span {
+  width: 13px;
+  height: 13px;
+  border: 1px solid rgba(255,255,255,0.75);
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+.choice-button.is-selected {
+  color: white;
+}
+
+.choice-button.is-selected span {
+  border-color: white;
+  background: white;
+  box-shadow: 0 0 18px rgba(255,255,255,0.45);
+}
+
+.primary-action,
+.ghost-action,
+.project-button,
+.exit-button {
+  border: 1px solid rgba(255,255,255,0.35);
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.primary-action,
+.ghost-action {
+  align-self: center;
+  padding: 12px 18px;
+  border-radius: 999px;
+}
+
+.ghost-action {
+  margin-top: 18px;
+  color: rgba(255,255,255,0.74);
+}
+
+.project-button {
+  align-self: center;
+  min-width: 180px;
+  padding: 16px 26px;
+  border-radius: 999px;
+  font-size: 18px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.primary-action:hover,
+.ghost-action:hover,
+.project-button:hover,
+.exit-button:hover {
+  background: white;
+  color: black;
+}
+
+.projection-canvas {
+  width: min(700px, 100%);
+  margin-top: 6px;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 8px;
+  overflow: hidden;
+  background: #090909;
+}
+
+.projection-canvas canvas {
+  max-width: 100%;
+  height: auto !important;
+}
+
+.projection-canvas--fullscreen {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  border: none;
+  border-radius: 0;
+}
+
+.projection-canvas--fullscreen canvas {
+  max-width: none;
+  width: 100vw !important;
+  height: 100vh !important;
+}
+
+.projection-page {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: black;
+}
+
+.projection-page .projection-canvas {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  border: none;
+  border-radius: 0;
+}
+
+.exit-button {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  z-index: 10;
+  padding: 10px 14px;
+  border-radius: 999px;
+  opacity: 0.35;
+}
+
+.exit-button:hover {
+  opacity: 1;
+}
